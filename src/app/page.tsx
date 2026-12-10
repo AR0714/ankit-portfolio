@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import ResearchPublication from "@/components/ResearchPublication";
+import Certifications from "@/components/Certifications";
 import About from "@/components/About";
 import Projects from "@/components/Projects";
 import GitHubGraph from "@/components/GitHubGraph";
@@ -20,6 +21,7 @@ export default function Home() {
         <GitHubGraph />
         <Skills />
         <ResearchPublication />
+        <Certifications />
         <Contact />
       </main>
       <CurrentlyBuilding />
