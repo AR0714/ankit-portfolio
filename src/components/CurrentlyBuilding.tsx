@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import { about } from "@/data/about";
 
 export default function CurrentlyBuilding() {
-  const { project, description, tag, status } = about.currentlyBuilding;
+  const { project, description, tag, status, href } = about.currentlyBuilding;
 
   return (
     <aside
@@ -32,13 +32,20 @@ export default function CurrentlyBuilding() {
 
         {/* Project */}
         <div className="min-w-0 flex-1 md:border-l md:border-white/10 md:pl-6">
-          <Link
-            href="/projects/microgrid-protection"
-            className="font-bold text-white underline-offset-4 decoration-white/40 hover:underline focus-visible:underline"
-          >
-            {project}
-          </Link>
-          <p className="mt-1 text-sm leading-relaxed text-white/60">{description}</p>
+          {/* Only a project with a page of its own gets a link. */}
+          {href ? (
+            <Link
+              href={href}
+              className="font-bold text-white underline-offset-4 decoration-white/40 hover:underline focus-visible:underline"
+            >
+              {project}
+            </Link>
+          ) : (
+            <p className="font-bold text-white">{project}</p>
+          )}
+          <p className="mt-1 text-sm leading-relaxed text-white/60">
+            {description}
+          </p>
         </div>
 
         {/* Badges */}

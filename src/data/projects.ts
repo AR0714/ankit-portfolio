@@ -282,11 +282,11 @@ Note: the dashboard's sensor readings are simulated. The model metrics come from
   },
   {
     id: "microgrid-protection",
-    title: "Data-Driven AC Microgrid Protection",
+    title: "Data-Driven AC Microgrid Protection System",
     description:
-      "B.Tech major project — developing an ML fault-protection scheme that detects, classifies and locates AC microgrid faults from voltage/current waveforms, overcoming fixed-threshold relay limitations.",
+      "B.Tech major project — an ML fault-protection scheme that detects, classifies and locates AC microgrid faults from voltage/current waveforms, overcoming fixed-threshold relay limitations.",
     longDescription:
-      "A B.Tech major project developing a data-driven protection scheme for AC microgrids. The simulation model was built in PSCAD/EMTDC and generates labeled voltage and current waveform data across 8 fault types. A machine learning model is being trained to detect, classify, and locate faults — overcoming the limitations of fixed-threshold relay protection. The system will enable adaptive relay decisions that respond correctly to the variable generation mix of a renewable microgrid.",
+      "A completed B.Tech major project: a data-driven protection scheme for AC microgrids. The simulation model was built in PSCAD/EMTDC and generates labeled voltage and current waveform data across 8 fault types. A machine learning model was trained on that data to detect, classify, and locate faults — overcoming the limitations of fixed-threshold relay protection. The scheme enables adaptive relay decisions that respond correctly to the variable generation mix of a renewable microgrid.",
     image: "/images/projects/microgrid-protection.jpg",
     gallery: [
       "/images/projects/microgrid-protection.jpg",
@@ -297,7 +297,7 @@ Note: the dashboard's sensor readings are simulated. The model metrics come from
       "Labeled waveform dataset pipeline established for ML training",
       "Covers fault detection, classification, and location simultaneously",
       "Designed to overcome fixed-threshold relay limitations in microgrids",
-      "B.Tech major project — currently ongoing",
+      "Completed as the B.Tech major project",
     ],
     report: "",
     category: "AI",

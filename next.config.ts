@@ -11,6 +11,16 @@ const nextConfig: NextConfig = {
         source: "/docs/:file*",
         headers: [{ key: "Content-Disposition", value: "attachment" }],
       },
+      {
+        // Same fix for the resume, with a friendly file name for the download.
+        source: "/resume.pdf",
+        headers: [
+          {
+            key: "Content-Disposition",
+            value: 'attachment; filename="Ankit_Raj_Resume.pdf"',
+          },
+        ],
+      },
     ];
   },
 };

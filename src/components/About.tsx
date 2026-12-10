@@ -126,7 +126,7 @@ export default function About() {
           <motion.div variants={fadeUp} className="mt-8">
             <motion.a
               href={about.resumeUrl}
-              download
+              download="Ankit_Raj_Resume.pdf"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.97 }}
               className="inline-flex items-center gap-2 rounded-full bg-indigo-500 px-8 py-3.5 font-semibold text-white shadow-lg shadow-indigo-500/30 transition-colors hover:bg-indigo-400"

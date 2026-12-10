@@ -60,6 +60,24 @@ const ieeePublication = {
   ],
 };
 
+// The project highlighted in the footer banner. `href` links the title to its
+// project page when there is one; omit it for work with nothing public to link to.
+export type CurrentlyBuilding = {
+  project: string;
+  description: string;
+  tag: string;
+  status: string;
+  href?: string;
+};
+
+const currentlyBuilding: CurrentlyBuilding = {
+  project: "FrontDesk AI",
+  description:
+    "A real-time AI voice agent that answers a business's phone like a human receptionist — greeting callers, answering questions about hours and services, and taking messages with callback details. Stage one of a three-stage build toward a fully autonomous appointment-booking agent.",
+  tag: "AI Voice Agent",
+  status: "In Progress",
+};
+
 export const about = {
   name: "Ankit Raj",
   title: "Engineer & Builder",
@@ -77,13 +95,7 @@ export const about = {
     github: "https://github.com/AR0714",
     linkedin: "https://linkedin.com/in/ankitraj0714",
   },
-  currentlyBuilding: {
-    project: "Data-Driven AC Microgrid Protection System",
-    description:
-      "ML fault-protection scheme for AC microgrids — detecting, classifying and locating faults from voltage/current waveforms",
-    tag: "B.Tech Major Project",
-    status: "In Progress",
-  },
+  currentlyBuilding,
   ieeePublication,
 };
 
