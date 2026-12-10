@@ -309,6 +309,8 @@ Note: the dashboard's sensor readings are simulated. The model metrics come from
       "PyTorch",
       "Variational Mode Decomposition",
     ],
+    githubUrl:
+      "https://github.com/AR0714/Data-Driven-AC-Microgrid-Protection-AOTG-Net",
     featured: false,
   },
 ];
